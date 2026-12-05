@@ -1,0 +1,6 @@
+date,sample,membrane,gel_batch,R_ohm,R_err_ohm,thickness_um_readings,sigma_written_in_journal_S_cm,journal_note
+2025-07-21,PVDF-1,PVDF,2025-07-21 (AM + PEGDA + AIBN in SN/LiTFSI melt),600,12,53;60;52;57;40;47;63,2.55e-6,thickness table in the same entry; second PVDF cell not measured
+2025-07-21,PVDF-HFP-2,PVDF-HFP,2025-07-21 (AM + PEGDA + AIBN in SN/LiTFSI melt),3864,52,30;22;46;33;21;33,6.8e-7,first PVDF-HFP cell not measured
+2025-07-22,PVDF-2,PVDF,2025-07-21 (AM + PEGDA + AIBN in SN/LiTFSI melt),270,,21;24;7;18;10;16;15,2.9e-4,cells 1 and 3 short-circuited; a second reading of 215 Ohm is also written ('not sure what it means')
+2025-08-08,PVDF,PVDF,2025-08-07 (AM + PEGDA + AIBN in SN/LiTFSI melt),5833,933,74;69;96;73;65;96;85;65;91;75,6.76e-7,thickness measured on Al foil; 32 um of Al subtracted
+2025-08-08,PVDF/PMMA,PVDF/PMMA (8:2) cast in the lab,2025-08-07 (AM + PEGDA + AIBN in SN/LiTFSI melt),434,3.9,180;158;140;188;148;183;196;125;171;151;200,1.93e-5,thickness measured on Al foil; 32 um of Al subtracted

@@ -1,0 +1,17 @@
+experiment,date,sample,membrane,melt,thickness_um,thickness_sd_um,R_ohm,R_err_ohm,sigma_reported_S_cm,source,note
+GPE14,2025-09-03,PVDF-HFP/SN1,PVDF-HFP/SN 4:1 cast in the lab,2M LiTFSI/SN,72.6,43.8,87.8,1.6,4.1e-5,slides GPE-experiments-14-15-16,
+GPE14,2025-09-03,PVDF-HFP1,PVDF-HFP cast in the lab,2M LiTFSI/SN,41.2,15.2,2662,48,3.7e-7,slides GPE-experiments-14-15-16,
+GPE14,2025-09-03,PVDF-HFP/SN2,PVDF-HFP/SN 4:1 cast in the lab,2M LiTFSI/SN,47.9,20.0,282.8,8.2,8.4e-6,slides GPE-experiments-14-15-16,
+GPE14,2025-09-03,PVDF-HFP2,PVDF-HFP cast in the lab,2M LiTFSI/SN,32.3,6.4,7590,285,2.1e-7,slides GPE-experiments-14-15-16,
+GPE15,2025-09-05,PVDF-HFP/SN1,PVDF-HFP/SN 4:1 cast in the lab,2M LiTFSI/SN,69.0,14.4,186.9,4.3,1.83e-5,slides GPE-experiments-14-15-16,
+GPE15,2025-09-05,PVDF-HFP/SN2,PVDF-HFP/SN 4:1 cast in the lab,2M LiTFSI/SN,38.5,4.3,114.7,1.9,1.67e-5,slides GPE-experiments-14-15-16,
+GPE15,2025-09-05,PVDF-HFP/SN3,PVDF-HFP/SN 4:1 cast in the lab,2M LiTFSI/SN,48.3,21.5,4025,107,6.0e-7,slides GPE-experiments-14-15-16,after 2.5 days of drying at room temperature
+GPE15,2025-09-05,PVDF-HFP/SN4,PVDF-HFP/SN 4:1 cast in the lab,2M LiTFSI/SN,42.5,8.9,2048,46.5,1.0e-6,slides GPE-experiments-14-15-16,after 2.5 days of drying at room temperature
+GPE15,2025-09-05,VDF-TFE mat,electrospun VDF-TFE mat (Tomsk Polytechnic),2M LiTFSI/SN,180.3,22.0,80,3,1.1e-4,slides GPE-experiments-14-15-16,"dripped with partly gelled precursor; after 2.5 days of drying; second attempt of the measurement"
+GPE16,2025-09-08,PVDF-HFP/SN/LiTFSI1,PVDF-HFP/SN/LiTFSI cast in the lab,2M LiTFSI/SN,85.3,25.2,46.4,4.4,9.1e-5,slides GPE-experiments-14-15-16,
+GPE16,2025-09-08,PVDF-HFP/SN/LiTFSI2,PVDF-HFP/SN/LiTFSI cast in the lab,2M LiTFSI/SN,82.9,23.9,20,5,2.1e-4,slides GPE-experiments-14-15-16,second attempt of the measurement
+GPE17,2025-09-15,free-standing,none,2M LiTFSI/SN,554.75,122.29,504,2,5.476e-5,sheet Dannye-eksperimentov-GPE-17.xlsx,eight thickness readings 378-741 um; t+ = 0.441 on the slide
+GPE21,2025-09-29,P-H-S-L-2,PVDF-HFP/SN/LiTFSI cast in the lab,2M LiTFSI/SN,67.4,2.88,5.342,0.1092,6.277e-4,sheet Dannye-eksperimentov-GPE-21.xlsx,
+GPE21,2025-09-29,P-H-S-L-3,PVDF-HFP/SN/LiTFSI cast in the lab,2M LiTFSI/SN,64.0,2.68,13.76,0.281,2.314e-4,sheet Dannye-eksperimentov-GPE-21.xlsx,
+GPE21,2025-09-29,PIS-2,polyimide separator,2M LiTFSI/SN,37.5,5.13,,,,sheet Dannye-eksperimentov-GPE-21.xlsx,thickness only; resistance not measured (cell used for the transference number)
+GPE21,2025-09-29,PIS-3,polyimide separator,2M LiTFSI/SN,46.0,4.60,,,,sheet Dannye-eksperimentov-GPE-21.xlsx,thickness only; resistance not measured (cell used for the transference number)
