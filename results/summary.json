@@ -1,0 +1,348 @@
+{
+  "n_rows_total": 44,
+  "n_literature_rows": 43,
+  "n_usable": 42,
+  "n_independent_papers_usable": 40,
+  "n_value_checked": 37,
+  "excluded": [
+    {
+      "id": "S06",
+      "doi": "10.1039/x0xx00000x",
+      "note": "DOI in the original table is the RSC manuscript-template placeholder 10.1039/x0xx00000x; paper not identified; excluded from analysis"
+    }
+  ],
+  "not_checked_ids": [
+    "S02",
+    "S05",
+    "S09",
+    "S10",
+    "S12"
+  ],
+  "n_main_set": 32,
+  "by_liquid_phase": {
+    "carbonate": {
+      "n": 9,
+      "median_S_cm": 0.0015000000000000005,
+      "ci95_S_cm": [
+        0.0005599999999999997,
+        0.005900000000000001
+      ],
+      "min_S_cm": 0.0003560000000000001,
+      "max_S_cm": 0.008809999999999995
+    },
+    "ether": {
+      "n": 6,
+      "median_S_cm": 0.0017005587317114339,
+      "ci95_S_cm": [
+        0.0002333452377915607,
+        0.006739881304592834
+      ],
+      "min_S_cm": 0.00015000000000000004,
+      "max_S_cm": 0.0113
+    },
+    "ionic liquid": {
+      "n": 3,
+      "median_S_cm": 0.00138,
+      "ci95_S_cm": [
+        0.0013000000000000006,
+        0.006150000000000001
+      ],
+      "min_S_cm": 0.0013000000000000006,
+      "max_S_cm": 0.006150000000000001
+    },
+    "succinonitrile": {
+      "n": 6,
+      "median_S_cm": 0.0005701210397801504,
+      "ci95_S_cm": [
+        0.0002264950330581226,
+        0.0012751862609046568
+      ],
+      "min_S_cm": 0.00011400000000000003,
+      "max_S_cm": 0.0016099999999999995
+    },
+    "solvent-free": {
+      "n": 2,
+      "median_S_cm": 0.00014966629547095772,
+      "ci95_S_cm": null,
+      "min_S_cm": 5.600000000000003e-05,
+      "max_S_cm": 0.00040000000000000013
+    },
+    "unknown": {
+      "n": 6,
+      "median_S_cm": 0.0011849050594878899,
+      "ci95_S_cm": [
+        0.00023162901372669178,
+        0.008839909501799212
+      ],
+      "min_S_cm": 0.000204,
+      "max_S_cm": 0.008879999999999997
+    }
+  },
+  "kruskal_wallis_liquid_phase": {
+    "classes": [
+      "carbonate",
+      "ether",
+      "ionic liquid",
+      "succinonitrile"
+    ],
+    "H": 4.040000000000006,
+    "p": 0.25717712125508085
+  },
+  "gels_vs_solvent_free": {
+    "n_gel": 24,
+    "n_free": 2,
+    "U": 44.0,
+    "p_one_sided": 0.02769230769230769
+  },
+  "carbonate_vs_succinonitrile": {
+    "U": 42.0,
+    "p": 0.08791208791208792
+  },
+  "support_effect": {
+    "n_with": 7,
+    "n_without": 17,
+    "median_with_S_cm": 0.000654,
+    "median_without_S_cm": 0.0015000000000000005,
+    "p_two_sided": 0.06454707255622588
+  },
+  "initiation_effect": {
+    "n_thermal": 15,
+    "n_uv": 5,
+    "median_thermal_S_cm": 0.0013000000000000006,
+    "median_uv_S_cm": 0.0014000000000000004,
+    "p_two_sided": 1.0
+  },
+  "gel_to_liquid_ratio": [
+    {
+      "id": "N01",
+      "first_author": "Jabbari",
+      "polymer_wt_pct": 45.0,
+      "ratio_measured": 0.1851851851851852,
+      "ratio_mackie_meares": 0.1438763376932224
+    },
+    {
+      "id": "N10",
+      "first_author": "Hosseinioun",
+      "polymer_wt_pct": 10.0,
+      "ratio_measured": 0.8666666666666667,
+      "ratio_mackie_meares": 0.6694214876033057
+    }
+  ],
+  "lab": {
+    "recomputed": [
+      {
+        "date": "2025-07-21",
+        "sample": "PVDF-1",
+        "sigma_S_cm": 4.405181460579247e-06,
+        "sigma_err_S_cm": 6.599280863770038e-07,
+        "sigma_journal_S_cm": 2.55e-06,
+        "journal_over_recomputed": 0.578863781848545
+      },
+      {
+        "date": "2025-07-21",
+        "sample": "PVDF-HFP-2",
+        "sigma_S_cm": 3.9687479069617833e-07,
+        "sigma_err_S_cm": 1.1746883436133369e-07,
+        "sigma_journal_S_cm": 6.8e-07,
+        "journal_over_recomputed": 1.7133867303770471
+      },
+      {
+        "date": "2025-07-22",
+        "sample": "PVDF-2",
+        "sigma_S_cm": 2.920998459523873e-06,
+        "sigma_err_S_cm": 1.0926159919029198e-06,
+        "sigma_journal_S_cm": 0.00029,
+        "journal_over_recomputed": 99.28112048620197
+      },
+      {
+        "date": "2025-08-08",
+        "sample": "PVDF",
+        "sigma_S_cm": 6.72752282806368e-07,
+        "sigma_err_S_cm": 1.4956323069067367e-07,
+        "sigma_journal_S_cm": 6.76e-07,
+        "journal_over_recomputed": 1.0048275082472915
+      },
+      {
+        "date": "2025-08-08",
+        "sample": "PVDF/PMMA",
+        "sigma_S_cm": 1.9169269433984044e-05,
+        "sigma_err_S_cm": 2.8230653377139845e-06,
+        "sigma_journal_S_cm": 1.93e-05,
+        "journal_over_recomputed": 1.006819799078216
+      }
+    ],
+    "best_recomputed_S_cm": 1.9169269433984044e-05,
+    "succinonitrile_literature_median_S_cm": 0.0005701210397801504,
+    "n_succinonitrile_literature": 6,
+    "polymer_fraction": 0.15,
+    "expected_from_mackie_meares_S_cm": [
+      0.0005463137996219283,
+      0.001638941398865785
+    ],
+    "gap_best_lab_to_SN_median": 29.74140677314583,
+    "gap_best_lab_to_expected": [
+      28.49945854761692,
+      85.49837564285076
+    ],
+    "R_expected_ohm_for_1mS_cm": {
+      "thickness_um": [
+        15.7,
+        79,
+        167
+      ],
+      "R": [
+        0.7808539395446112,
+        3.9291376575811654,
+        8.305898592608285
+      ]
+    },
+    "reported_in_talk": [
+      {
+        "sample": "free-standing gel",
+        "electrolyte": "1M LiTFSI/SN",
+        "sigma_low_S_cm": 4.3e-05,
+        "sigma_high_S_cm": 6.7e-05
+      },
+      {
+        "sample": "gel in polyimide separator (PIS)",
+        "electrolyte": "2M LiTFSI/SN",
+        "sigma_low_S_cm": 0.0002,
+        "sigma_high_S_cm": 0.0005
+      }
+    ],
+    "autumn_2025": {
+      "rows": [
+        {
+          "experiment": "GPE14",
+          "sample": "PVDF-HFP/SN1",
+          "membrane": "PVDF-HFP/SN 4:1 cast in the lab",
+          "sigma_S_cm": 4.112560104097238e-05,
+          "sigma_err_S_cm": 2.4827951677817763e-05,
+          "sigma_reported_S_cm": 4.1e-05,
+          "reported_over_recomputed": 0.9969459159795075
+        },
+        {
+          "experiment": "GPE14",
+          "sample": "PVDF-HFP1",
+          "membrane": "PVDF-HFP cast in the lab",
+          "sigma_S_cm": 7.697670519564811e-07,
+          "sigma_err_S_cm": 2.844934853299734e-07,
+          "sigma_reported_S_cm": 3.7e-07,
+          "reported_over_recomputed": 0.4806648960352203
+        },
+        {
+          "experiment": "GPE14",
+          "sample": "PVDF-HFP/SN2",
+          "membrane": "PVDF-HFP/SN 4:1 cast in the lab",
+          "sigma_S_cm": 8.424153304125912e-06,
+          "sigma_err_S_cm": 3.527435136863715e-06,
+          "sigma_reported_S_cm": 8.4e-06,
+          "reported_over_recomputed": 0.9971328508333196
+        },
+        {
+          "experiment": "GPE14",
+          "sample": "PVDF-HFP2",
+          "membrane": "PVDF-HFP cast in the lab",
+          "sigma_S_cm": 2.116561537330459e-07,
+          "sigma_err_S_cm": 4.276639443978953e-08,
+          "sigma_reported_S_cm": 2.1e-07,
+          "reported_over_recomputed": 0.9921752630205369
+        },
+        {
+          "experiment": "GPE15",
+          "sample": "PVDF-HFP/SN1",
+          "membrane": "PVDF-HFP/SN 4:1 cast in the lab",
+          "sigma_S_cm": 1.8361575497158872e-05,
+          "sigma_err_S_cm": 3.86202231509764e-06,
+          "sigma_reported_S_cm": 1.83e-05,
+          "reported_over_recomputed": 0.9966465025199827
+        },
+        {
+          "experiment": "GPE15",
+          "sample": "PVDF-HFP/SN2",
+          "membrane": "PVDF-HFP/SN 4:1 cast in the lab",
+          "sigma_S_cm": 1.6694271221223763e-05,
+          "sigma_err_S_cm": 1.8964667568600538e-06,
+          "sigma_reported_S_cm": 1.67e-05,
+          "reported_over_recomputed": 1.0003431583625497
+        },
+        {
+          "experiment": "GPE15",
+          "sample": "PVDF-HFP/SN3",
+          "membrane": "PVDF-HFP/SN 4:1 cast in the lab",
+          "sigma_S_cm": 5.968310365946075e-07,
+          "sigma_err_S_cm": 2.662480188473761e-07,
+          "sigma_reported_S_cm": 6e-07,
+          "reported_over_recomputed": 1.0053096491487339
+        },
+        {
+          "experiment": "GPE15",
+          "sample": "PVDF-HFP/SN4",
+          "membrane": "PVDF-HFP/SN 4:1 cast in the lab",
+          "sigma_S_cm": 1.0321174745797046e-06,
+          "sigma_err_S_cm": 2.177867113064391e-07,
+          "sigma_reported_S_cm": 1e-06,
+          "reported_over_recomputed": 0.9688819583325208
+        },
+        {
+          "experiment": "GPE15",
+          "sample": "VDF-TFE mat",
+          "membrane": "electrospun VDF-TFE mat (Tomsk Polytechnic)",
+          "sigma_S_cm": 0.00011209232906042474,
+          "sigma_err_S_cm": 1.4377169238450066e-05,
+          "sigma_reported_S_cm": 0.00011,
+          "reported_over_recomputed": 0.9813338782594406
+        },
+        {
+          "experiment": "GPE16",
+          "sample": "PVDF-HFP/SN/LiTFSI1",
+          "membrane": "PVDF-HFP/SN/LiTFSI cast in the lab",
+          "sigma_S_cm": 9.143262827140807e-05,
+          "sigma_err_S_cm": 2.8392174381380882e-05,
+          "sigma_reported_S_cm": 9.1e-05,
+          "reported_over_recomputed": 0.9952683382334383
+        },
+        {
+          "experiment": "GPE16",
+          "sample": "PVDF-HFP/SN/LiTFSI2",
+          "membrane": "PVDF-HFP/SN/LiTFSI cast in the lab",
+          "sigma_S_cm": 0.0002061553872237207,
+          "sigma_err_S_cm": 7.871050835408715e-05,
+          "sigma_reported_S_cm": 0.00021,
+          "reported_over_recomputed": 1.018649101670611
+        },
+        {
+          "experiment": "GPE17",
+          "sample": "free-standing",
+          "membrane": "none",
+          "sigma_S_cm": 5.4744050520975285e-05,
+          "sigma_err_S_cm": 1.2089206139556924e-05,
+          "sigma_reported_S_cm": 5.476e-05,
+          "reported_over_recomputed": 1.0002913463449075
+        },
+        {
+          "experiment": "GPE21",
+          "sample": "P-H-S-L-2",
+          "membrane": "PVDF-HFP/SN/LiTFSI cast in the lab",
+          "sigma_S_cm": 0.0006275179687145351,
+          "sigma_err_S_cm": 3.074176404891288e-05,
+          "sigma_reported_S_cm": 0.0006277,
+          "reported_over_recomputed": 1.000290081391355
+        },
+        {
+          "experiment": "GPE21",
+          "sample": "P-H-S-L-3",
+          "membrane": "PVDF-HFP/SN/LiTFSI cast in the lab",
+          "sigma_S_cm": 0.00023132985914519672,
+          "sigma_err_S_cm": 1.1158647848676214e-05,
+          "sigma_reported_S_cm": 0.0002314,
+          "reported_over_recomputed": 1.000303207095973
+        }
+      ],
+      "best_S_cm": 0.0006275179687145351,
+      "best_sample": "GPE21 P-H-S-L-2",
+      "polyimide_separator_measured": false,
+      "gap_best_autumn_to_SN_median": 0.9085334097253632
+    }
+  }
+}
