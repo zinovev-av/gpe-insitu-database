@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this database or code, please cite it as below."
+type: dataset
+title: "In-situ polymerised gel electrolytes: a conductivity database and a re-check of lab measurements"
+abstract: >-
+  A checked table of 43 in-situ polymerised gel polymer electrolytes from 41 papers (composition,
+  liquid phase, support, polymer content, room-temperature ionic conductivity, transference number,
+  with the source of every number), statistics of their conductivity, the Mackie-Meares obstruction
+  model, and a re-analysis of acrylamide/PEGDA gels in succinonitrile/LiTFSI measured in the lab.
+authors:
+  - family-names: Zinovev
+    given-names: Aleksandr
+license: MIT
+keywords:
+  - gel polymer electrolyte
+  - in situ polymerization
+  - ionic conductivity
+  - succinonitrile
+  - lithium metal battery
+  - meta-analysis
+version: 1.0.0
+date-released: 2026-12-05
