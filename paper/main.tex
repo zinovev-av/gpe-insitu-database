@@ -1,0 +1,74 @@
+\documentclass[10pt,a4paper,twocolumn]{article}
+\usepackage[margin=1.8cm,columnsep=0.6cm]{geometry}
+\usepackage{xcolor}
+\usepackage{graphicx,amsmath,amssymb,booktabs,siunitx,hyperref,authblk}
+\usepackage[font=small,labelfont=bf]{caption}
+\hypersetup{colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black}
+\sisetup{range-phrase=--,range-units=single}
+\title{\textbf{How conductive are in-situ polymerised gel electrolytes? A checked database of 40 papers and a re-analysis of laboratory measurements on acrylamide/PEGDA gels in succinonitrile}}
+\author{Aleksandr Zinovev}
+\affil{Independent research project. Code and data: \url{https://github.com/zinovev-av/gpe-insitu-database}}
+\date{December 2026 --- preprint, not peer reviewed}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Gel polymer electrolytes formed by polymerising a monomer inside the liquid electrolyte (``in situ'') are widely proposed for lithium-metal and anode-free cells, but their reported conductivities are scattered and rarely compared. I compiled 43 entries from 41 papers (2012--2025), matched every DOI to its title and re-read 37 of the 42 usable conductivity values from the abstract or full text; one DOI in the starting table was a manuscript-template placeholder and one value was corrected. At 20--30\,\si{\celsius} the median conductivity is \SI{1.5}{mS/cm} for carbonate-based gels ($n=9$), \SI{1.7}{mS/cm} for ether-based ($n=6$), \SI{1.4}{mS/cm} for ionic-liquid-based ($n=3$) and \SI{0.57}{mS/cm} for succinonitrile-based gels ($n=6$); the liquids cannot be told apart with this many papers (Kruskal--Wallis $p=0.26$), gels in a support membrane tend to be about two times lower, and the curing method makes no difference. The ratio of gel to liquid conductivity follows the Mackie--Meares obstruction law within about 25\%. For acrylamide/PEGDA gels with 15\,wt\% polymer in a LiTFSI/succinonitrile melt this predicts 0.5--\SI{1.6}{mS/cm}; my early laboratory measurements (July--August 2025), recomputed from the lab journal, give $4\times10^{-7}$ to $1.9\times10^{-5}$\,S/cm and reveal a factor-of-100 arithmetic slip in one entry, while later gels in a polyimide separator with 2\,M LiTFSI reached 0.2--\SI{0.5}{mS/cm}, within the literature range. I discuss what in the measurement could cause the gap and give a protocol that would detect it.
+\end{abstract}
+
+\section{Introduction}
+In-situ gelation turns a liquid electrolyte into a solid-like gel inside the cell, filling the electrode pores and suppressing leakage. Conductivity is the first property reported, but values come from different cells, temperatures and definitions. I ask: (i) what conductivity do in-situ gels reach, and what does it depend on; (ii) where do my own acrylamide (AM)/poly(ethylene glycol) diacrylate (PEGDA) gels in succinonitrile (SN)/LiTFSI fall, and are those numbers right?
+
+\section{Data and methods}
+\textbf{Literature table.} Starting from my 13-entry lab table, 30 entries were added by keyword search (in-situ, crosslinked, gel polymer electrolyte, ionic conductivity; acrylate, PEGDA, ETPTA, PETEA, acrylamide, succinonitrile, 1,3-dioxolane, vinylene carbonate). For each entry the composition, liquid phase, support, polymer content, conductivity, temperature and Li$^+$ transference number were recorded, together with \emph{where} each was verified. Main statistics use the 32 entries that are verified, formed in situ, measured at 20--30\,\si{\celsius}, and from distinct papers. Medians carry percentile-bootstrap 95\% intervals; groups are compared with rank tests.
+
+\textbf{Obstruction model.} Mackie and Meares \cite{mackie} give $\sigma_\mathrm{gel}/\sigma_\mathrm{liq}=((1-\phi)/(1+\phi))^2$ for a volume fraction $\phi$ of inert polymer; wt\% is used for $\phi$.
+
+\textbf{Laboratory data.} Gels were made by mixing AM, PEGDA and AIBN into a SN/LiTFSI melt (polymer 15.0\,wt\% from the recorded masses), soaking PVDF, PVDF-HFP or cast PVDF/PMMA membranes and curing at \SI{80}{\celsius}; conductivity was measured with \SI{16}{mm} Al blocking electrodes. The journal gives one resistance per cell and 6--11 micrometer readings of the thickness. I recompute $\sigma=l/(RS)$ with the spread of the readings as the thickness uncertainty.
+
+\section{Results}
+\begin{figure}[t]
+\centering\includegraphics[width=\columnwidth]{../figures/fig1_conductivity_by_liquid.png}
+\caption{Conductivity of in-situ gels at 20--30\,\si{\celsius} by liquid phase (filled: verified values, bars: medians; hollow: not re-checked or other temperature), the band expected for the laboratory gel from the obstruction model, and the laboratory gels recomputed from the journal.}\label{fig:lit}
+\end{figure}
+
+\textbf{Literature.} Typical in-situ gels conduct 0.5--\SI{5}{mS/cm} (Fig.~\ref{fig:lit}). Medians: carbonate \SI{1.5}{mS/cm} (95\% CI 0.6--5.9), ether 1.7, ionic liquid 1.4, SN \SI{0.57}{mS/cm} (0.23--1.3). The differences are within the scatter (Kruskal--Wallis $H=4.0$, $p=0.26$); SN-based gels are about 2.6$\times$ lower than carbonate gels ($p=0.09$). Gels inside a porous membrane (median \SI{0.65}{mS/cm}, $n=7$) tend to be lower than free-standing ones ($1.5$, $n=17$; $p=0.06$); thermally and UV-cured gels do not differ ($p=1.0$). These tests are underpowered: no significance is not the same as no effect. Solvent-free networks are lower (0.06--\SI{0.4}{mS/cm}).
+
+\textbf{Polymer content.} Two papers report both the gel and its liquid: 10\,wt\% PMMA network keeps 87\% of the liquid conductivity \cite{hosseinioun}, a $\approx$45\,wt\% methacrylated-PEO gel keeps 19\% \cite{jabbari}. Mackie--Meares gives 67\% and 14\%: right in magnitude, $\sim$25\% low. For 15\,wt\% it gives 0.55, i.e.\ 0.5--\SI{1.6}{mS/cm} for a SN/LiTFSI liquid of 1--\SI{3}{mS/cm} \cite{alarco}.
+
+\textbf{Laboratory gels.} Recomputed conductivities are $0.4$--$4.4\,\mu$S/cm on PVDF and PVDF-HFP and $19\pm3\,\mu$S/cm on PVDF/PMMA (Table~\ref{tab:lab}): 30$\times$ below the SN literature median and 28--85$\times$ below the obstruction-model estimate; the other gels are $10^2$--$10^3\times$ below. September gels with 2\,M LiTFSI/SN, recomputed from the lab slides and sheets, depend mostly on the membrane: 0.2--\SI{0.8}{\micro S/cm} on PVDF-HFP, 8--\SI{41}{\micro S/cm} on PVDF-HFP/SN, $55\pm12\,\mu$S/cm free-standing and 0.09--\SI{0.63}{mS/cm} on PVDF-HFP/SN/LiTFSI, the best at the succinonitrile literature median. My talk attributed 0.2--\SI{0.5}{mS/cm} to a gel in a polyimide separator; the sheets show these values come from the PVDF-HFP/SN/LiTFSI membranes, and the polyimide gel was not measured. The entry of 22.07.2025 reports $2.9\times10^{-4}$\,S/cm, but its own $R$ and $l$ give $2.9\times10^{-6}$\,S/cm.
+
+\begin{table}[t]
+\centering\small
+\caption{Laboratory gels: journal values vs.\ recomputed from the journal's own $R$ and thickness readings.}\label{tab:lab}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+date & membrane & $R$, $\Omega$ & $l$, \si{\micro m} & $\sigma$, S/cm (journal) \\
+\midrule
+21.07 & PVDF & 600 & $53\pm8$ & $4.4\times10^{-6}$ ($2.6\times10^{-6}$)\\
+21.07 & PVDF-HFP & 3864 & $31\pm9$ & $4.0\times10^{-7}$ ($6.8\times10^{-7}$)\\
+22.07 & PVDF & 270 & $16\pm6$ & $2.9\times10^{-6}$ ($2.9\times10^{-4}$)\\
+08.08 & PVDF & 5833 & $79\pm12$ & $6.7\times10^{-7}$ ($6.8\times10^{-7}$)\\
+08.08 & PVDF/PMMA & 434 & $167\pm25$ & $1.9\times10^{-5}$ ($1.9\times10^{-5}$)\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering\includegraphics[width=0.85\columnwidth]{../figures/fig4_R_vs_thickness.png}
+\caption{Measured resistance vs.\ gel thickness for the laboratory cells (16\,mm discs) against lines of constant conductivity. A gel at the literature level (\SI{1}{mS/cm}) would show only a few ohms.}\label{fig:R}
+\end{figure}
+
+\section{Discussion}
+At \SI{1}{mS/cm} an \SI{80}{\micro m} gel between \SI{16}{mm} discs has $R\approx\SI{4}{\ohm}$; the measured cells showed 270--\SI{5800}{\ohm} (Fig.~\ref{fig:R}). The expected value ignores the tortuosity of the PVDF membranes (MacMullin factor typically 3--10), which would reduce the gap of the best gel to 3--30$\times$; some thicknesses are also doubtful (16 vs \SI{53}{\micro m} on the same membrane type), and the measurement temperature was not recorded. Beyond that, either the gels were genuinely poor conductors or the resistance was read from a low-frequency (interfacial) feature. The journal records premature gelation of the precursor before the membranes were soaked on several days, which would leave the membrane pores unfilled; uneven gels (thickness spreads of 15--40\%) also suggest poor electrode contact. Distinguishing these needs the spectra, which were not kept with the journal. A protocol that would: (1) save each spectrum and test it with Kramers--Kronig transforms; (2) take $R$ from the high-frequency intercept after subtracting the empty-cell resistance; (3) first measure the monomer-free SN/LiTFSI liquid in the same cell (expected 1--\SI{3}{mS/cm}); (4) fix the thickness with a spacer; (5) soak membranes in fresh precursor before initiation.
+
+\textbf{Limits.} Literature values come from different set-ups; 20--30\,\si{\celsius} without temperature correction ($\pm30$\%); search and abstract reporting favour the best results; groups are small; wt\% stands in for volume fraction.
+
+\begin{thebibliography}{9}\small
+\bibitem{mackie} J.\,S. Mackie, P. Meares, Proc. R. Soc. A \textbf{232}, 498 (1955).
+\bibitem{alarco} P.-J. Alarco et al., Nat. Mater. \textbf{3}, 476 (2004).
+\bibitem{hosseinioun} A. Hosseinioun et al., RSC Adv. \textbf{9}, 27574 (2019).
+\bibitem{jabbari} V. Jabbari et al., Energy Storage Mater. \textbf{46}, 352 (2022).
+\end{thebibliography}
+\noindent All 41 papers (40 used, one with an invalid DOI) are listed with DOIs in \texttt{data/gpe\_systems.csv}.
+\end{document}
